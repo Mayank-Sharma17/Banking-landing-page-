@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+*{
+    font-family: 'Host Grotesk', sans-serif;
+}
+
+#right::-webkit-scrollbar{
+    display: none;
+}

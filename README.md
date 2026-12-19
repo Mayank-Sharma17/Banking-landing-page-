@@ -1,0 +1,28 @@
+## Online Banking Platform - Landing Page
+
+A modern, responsive landing page for a digital banking platform.
+
+![React](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-7-646CFF?logo=vite&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4-06B6D4?logo=tailwindcss&logoColor=white)
+![Lucide](https://img.shields.io/badge/Icons-Lucide-F56565?logo=lucide&logoColor=white)
+
+## Getting Started
+
+```bash
+# Clone the repository
+git clone https://github.com/your-username/online-banking-platform.git
+
+# Move into the project
+cd online-banking-platform
+
+# Install dependencies
+npm install
+
+# Start the dev server
+npm run dev
+```
+Open `http://localhost:5173` in your browser.
+
+![alt text](image.png)
+![alt text](image-1.png)
